@@ -1,0 +1,1 @@
+"""PlayIQ AI FastAPI backend."""
